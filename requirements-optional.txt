@@ -1,0 +1,7 @@
+# Optional extras that are not needed for the core toolkit.
+#
+#   pip install -r requirements-optional.txt
+
+# FLOPs/MACs estimation (Phase 5). The benchmarking module degrades gracefully
+# when this is absent: the metric is reported as "unavailable", never guessed.
+thop>=0.1.1

@@ -1,0 +1,23 @@
+# Example experiment configuration.
+#
+# Validate it with:
+#     python main.py config-check experiments/configs/example_baseline.yaml
+#
+# This file only demonstrates the Phase 0 configuration schema. The `params`
+# block is intentionally free-form: each compression method will document the
+# keys it understands when that method is implemented.
+
+schema_version: 1
+name: baseline_resnet18_cifar10
+method: baseline
+seed: 42
+description: >-
+  Reference configuration for the uncompressed CIFAR-10 ResNet-18 baseline.
+  Filled in during Phase 1; no accuracy is claimed until a model is trained.
+
+params:
+  dataset: cifar10
+  model: resnet18_cifar10
+  batch_size: 128
+  num_workers: 2
+  device: auto

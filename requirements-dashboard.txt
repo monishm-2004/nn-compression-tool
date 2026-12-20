@@ -1,0 +1,8 @@
+# Optional Streamlit dashboard dependencies (Phase 7).
+#
+#   pip install -r requirements-dashboard.txt
+
+-r requirements.txt
+
+streamlit==1.68.0
+plotly==7.2.0

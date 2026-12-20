@@ -1,0 +1,19 @@
+# Core runtime dependencies, pinned to the exact versions used for the
+# benchmarks in this repository (see docs/environment.md).
+#
+# PyTorch is listed here for completeness, but on a CPU-only machine install
+# the CPU wheels FIRST so pip does not pull the multi-gigabyte CUDA build:
+#
+#   pip install --index-url https://download.pytorch.org/whl/cpu \
+#       torch==2.16.0 torchvision==0.29.2
+#   pip install -r requirements.txt
+#
+# On a CUDA machine, plain `pip install -r requirements.txt` is fine.
+
+torch==2.16.0
+torchvision==0.29.2
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+PyYAML==6.0.5
+tqdm==4.70.2
