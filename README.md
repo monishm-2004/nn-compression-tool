@@ -212,3 +212,4 @@ a typo fails loudly instead of silently running with a default.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+# nn-compression-tool
